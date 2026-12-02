@@ -1,0 +1,17 @@
+{
+  "profiles": {
+    "Docker Compose": {
+      "commandName": "DockerCompose",
+      "commandVersion": "1.0",
+      "composeLaunchAction": "LaunchBrowser",
+      "composeLaunchServiceName": "catalog",
+      "composeLaunchUrl": "http://localhost:3000",
+      "serviceActions": {
+        "catalog": "StartDebugging",
+        "keycloak": "StartWithoutDebugging",
+        "mongo": "StartWithoutDebugging",
+        "ui": "StartWithoutDebugging"
+      }
+    }
+  }
+}

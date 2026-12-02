@@ -1,0 +1,4 @@
+services:
+  catalog:
+    environment:
+      - ASPNETCORE_URLS=http://+:8080
