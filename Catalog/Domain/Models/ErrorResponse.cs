@@ -1,6 +1,4 @@
-﻿using System.Text.Json;
-
-namespace Catalog.Domain.Models;
+﻿namespace Catalog.Domain.Models;
 
 public class ErrorResponse
 {

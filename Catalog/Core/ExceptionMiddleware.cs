@@ -1,7 +1,5 @@
-﻿using System;
-using System.Net;
+﻿using System.Net;
 using System.Text.Json;
-using System.Text;
 using Catalog.Domain.Models;
 
 namespace Catalog.Core;

@@ -7,7 +7,6 @@ using Catalog.Repositories.MongoDb;
 using Catalog.Services;
 using Catalog.Services.MongoDb;
 using Microsoft.Extensions.Options;
-using Microsoft.OpenApi.Models;
 using Serilog;
 using Catalog.Clients;
 using Refit;

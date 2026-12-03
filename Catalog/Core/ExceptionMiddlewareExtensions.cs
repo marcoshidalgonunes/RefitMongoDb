@@ -1,6 +1,4 @@
-﻿using Microsoft.AspNetCore.Builder;
-
-namespace Catalog.Core;
+﻿namespace Catalog.Core;
 
 public static class ExceptionMiddlewareExtensions
 {
